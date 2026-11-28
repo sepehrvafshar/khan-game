@@ -389,3 +389,4 @@
   .k-time .k-v { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .k-hud *, .k-hud { animation: none !important; transition-duration: .01s !important; } }
+.k-hud.k-aside { opacity: 0; transform: translateY(-10px); }

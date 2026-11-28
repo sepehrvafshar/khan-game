@@ -108,6 +108,23 @@
       q.bind('objectivePropertiesChange', render);
       // The original export never listened for the timer running out, so the game
       // carried on at 0:00. Stop the clock and show the timeout screen instead.
+      // On phones the quiz, score and timeout cards fill the screen: step the HUD aside.
+      var root = tour.player.getById('rootPlayer');
+      var narrow = function () { return innerWidth < 700 || (root.get && root.get('isMobile')); };
+      var wrap = function (name, ends) {
+        var orig = root[name]; if (typeof orig !== 'function') return;
+        root[name] = function () {
+          var res = orig.apply(this, arguments);
+          if (narrow()) {
+            hud.classList.add('k-aside');
+            if (!ends && res && typeof res.then === 'function') res.then(function () { hud.classList.remove('k-aside'); }, function () { hud.classList.remove('k-aside'); });
+          }
+          return res;
+        };
+      };
+      wrap('quizShowQuestion', false);
+      wrap('quizShowScore', true);
+      wrap('quizShowTimeout', true);
       q.bind('timeout', function () {
         try { q.pauseTimer(); } catch (e) {}
         try { tour.player.getById('rootPlayer').quizShowTimeout(); } catch (e) {}

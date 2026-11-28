@@ -213,8 +213,13 @@
 
   function begin() {
     if (started) return;
+    finishBegin();
+  }
+
+  function finishBegin() {
     started = true;
     resume();
+    loader.style.pointerEvents = 'none'; // let clicks reach the tour while it fades
     loader.classList.add('k-out');
     setTimeout(function () { loader.hidden = true; }, reduced ? 0 : 950);
     helpBtn.hidden = false;
