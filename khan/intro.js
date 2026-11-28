@@ -46,55 +46,83 @@
   function seen() { try { return localStorage.getItem(SEEN_KEY) === '1'; } catch (e) { return false; } }
   function markSeen() { try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {} }
 
-  /* ---------- loading screen ---------- */
+  /* ---------- title / loading screen ---------- */
+  var FOOT = '<svg viewBox="0 0 20 34" aria-hidden="true"><path d="M10 1c4.5 0 7 4 7 9.5 0 4.5-1.6 7.6-3.3 9.6-1 1.2-1.3 2.3-1.3 3.4H7.6c0-1.1-.3-2.2-1.3-3.4C4.6 18.1 3 15 3 10.5 3 5 5.5 1 10 1z"/><rect x="6.4" y="25.4" width="7.2" height="7.6" rx="3.6"/></svg>';
+  var steps = '';
+  for (var f = 0; f < 9; f++) steps += '<i class="k-foot-' + (f % 2 ? 'r' : 'l') + '" style="--i:' + f + '">' + FOOT + '</i>';
+
   var loader = el('div', { id: 'k-loader', 'class': 'k-layer', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'k-title' });
   loader.innerHTML =
-    '<div class="k-art" role="img" aria-label="Khan Game title art: an archaeologist and a masked thief at the gate of the Alarahan"></div>' +
+    '<div class="k-pano" aria-hidden="true"><div class="k-pano-strip"></div></div>' +
+    '<div class="k-glow" aria-hidden="true"></div>' +
+    '<div class="k-shade" aria-hidden="true"></div>' +
+    '<div class="k-grain" aria-hidden="true"></div>' +
     '<div class="k-dust" aria-hidden="true"></div>' +
-    '<div class="k-art-fg" aria-hidden="true"></div>' +
-    '<div class="k-panel">' +
-      '<p class="k-eyebrow">Khan Game · CAADRIA 2022</p>' +
-      '<h1 class="k-title" id="k-title">The Alarahan</h1>' +
-      '<p class="k-tag">A 360° treasure hunt in a Seljuk caravanserai. Find the thief who stole part of its inscription.</p>' +
-      '<div class="k-bar" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><b></b></div>' +
-      '<div class="k-status"><span aria-live="polite">Opening the caravanserai gates…</span><span class="k-pct">0%</span></div>' +
+    '<div class="k-trail" aria-hidden="true">' + steps + '</div>' +
+    '<div class="k-thief" aria-hidden="true"><div class="k-thief-shadow"></div><img src="khan/thief.webp" alt="" draggable="false"></div>' +
+    '<main class="k-hero">' +
+      '<p class="k-chip"><span class="k-dot-live"></span>CAADRIA 2022 · Alarahan, Antalya</p>' +
+      '<h1 class="k-title" id="k-title"><span>Khan</span><span>Game</span></h1>' +
+      '<p class="k-tag">Someone stole the inscription over the gate of a Seljuk caravanserai. Follow his footprints through the Alarahan in 360°, before the trail goes cold.</p>' +
+      '<ul class="k-facts" aria-label="At a glance">' +
+        '<li><b>20</b><span>minutes</span></li>' +
+        '<li><b>6</b><span>hidden objects</span></li>' +
+        '<li><b>1</b><span>padlock, one try</span></li>' +
+      '</ul>' +
       '<div class="k-actions">' +
-        '<button class="k-btn" data-k="start" disabled>Loading…</button>' +
+        '<button class="k-start" data-k="start" disabled aria-describedby="k-status">' +
+          '<span class="k-start-fill" aria-hidden="true"></span>' +
+          '<span class="k-start-label">Loading <span class="k-pct">0%</span></span>' +
+          '<svg class="k-start-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>' +
+        '</button>' +
         '<button class="k-ghost" data-k="howto">How to play</button>' +
       '</div>' +
-    '</div>';
+      '<p class="k-status" id="k-status" aria-live="polite">Opening the caravanserai gates…</p>' +
+    '</main>' +
+    '<p class="k-byline">A serious game from the Digital Caravanserai project · Varinlioğlu, Vaez Afshar, Eshaghi, Balaban, Nagakura</p>';
 
   var dust = loader.querySelector('.k-dust');
   if (!reduced) {
-    for (var i = 0; i < 26; i++) {
+    for (var i = 0; i < 22; i++) {
       var d = document.createElement('i');
       d.style.left = (Math.random() * 100) + '%';
       d.style.setProperty('--dx', (Math.random() * 80 - 40) + 'px');
-      d.style.animationDuration = (9 + Math.random() * 10) + 's';
-      d.style.animationDelay = (-Math.random() * 15) + 's';
-      var s = 2 + Math.random() * 3; d.style.width = d.style.height = s + 'px';
+      d.style.animationDuration = (10 + Math.random() * 12) + 's';
+      d.style.animationDelay = (-Math.random() * 18) + 's';
+      var s = 1.5 + Math.random() * 2.5; d.style.width = d.style.height = s + 'px';
       dust.appendChild(d);
     }
   }
 
-  var bar = loader.querySelector('.k-bar'), fill = bar.querySelector('b');
-  var statusEl = loader.querySelector('.k-status span'), pctEl = loader.querySelector('.k-pct');
-  var startBtn = loader.querySelector('[data-k="start"]');
-  var LINES = ['Opening the caravanserai gates…', 'Stitching the 360° panoramas…', 'Hiding six objects…', 'Writing the clue cards…', 'Locking the padlock…'];
+  // Gentle parallax: the gallery, the trail and the thief drift with the pointer.
+  if (!reduced && window.matchMedia && matchMedia('(pointer: fine)').matches) {
+    var raf = 0, px = 0, py = 0;
+    loader.addEventListener('pointermove', function (e) {
+      px = e.clientX / innerWidth - 0.5; py = e.clientY / innerHeight - 0.5;
+      if (!raf) raf = requestAnimationFrame(function () {
+        raf = 0;
+        loader.style.setProperty('--mx', px.toFixed(3));
+        loader.style.setProperty('--my', py.toFixed(3));
+      });
+    });
+  }
+
+  var statusEl = loader.querySelector('.k-status'), pctEl = loader.querySelector('.k-pct');
+  var startBtn = loader.querySelector('[data-k="start"]'), startLabel = loader.querySelector('.k-start-label');
+  var LINES = ['Opening the caravanserai gates…', 'Lighting the lamps in the gallery…', 'Hiding six objects…', 'Writing the clue cards…', 'Locking the padlock…'];
   var lineIdx = 0;
   var lineTimer = setInterval(function () {
     if (tourReady) return;
     lineIdx = (lineIdx + 1) % LINES.length;
-    statusEl.style.opacity = 0;
-    setTimeout(function () { statusEl.textContent = LINES[lineIdx]; statusEl.style.opacity = 1; }, 300);
+    statusEl.classList.add('k-swap');
+    setTimeout(function () { statusEl.textContent = LINES[lineIdx]; statusEl.classList.remove('k-swap'); }, 300);
   }, 2600);
 
   function setProgress(p) {
     progress = Math.max(progress, Math.min(p, 1));
     var v = Math.round(progress * 100);
-    fill.style.width = v + '%';
+    startBtn.style.setProperty('--p', progress.toFixed(3));
     pctEl.textContent = v + '%';
-    bar.setAttribute('aria-valuenow', v);
   }
 
   // Count real network loads; the curve approaches 92% until the tour says it is ready.
@@ -113,9 +141,9 @@
     tourReady = true;
     clearInterval(progTimer); clearInterval(lineTimer);
     setProgress(1);
-    statusEl.textContent = 'The thief is close. Ready when you are.';
+    statusEl.textContent = 'The trail is fresh. Ready when you are.';
     startBtn.disabled = false;
-    startBtn.textContent = seen() ? 'Start the hunt' : 'Begin';
+    startLabel.textContent = seen() ? 'Start the hunt' : 'Begin the hunt';
     loader.classList.add('k-ready');
     if (!guideOpen) startBtn.focus({ preventScroll: true });
   }
@@ -176,7 +204,7 @@
     setTimeout(function () { guide.hidden = true; }, reduced ? 0 : 420);
     if (started) { resume(); helpBtn.hidden = false; return; }
     if (thenStart && tourReady) begin();
-    else { startBtn.textContent = tourReady ? 'Start the hunt' : 'Loading…'; startBtn.focus({ preventScroll: true }); }
+    else { if (tourReady) startLabel.textContent = 'Start the hunt'; startBtn.focus({ preventScroll: true }); }
   }
 
   /* ---------- start ---------- */
@@ -190,6 +218,7 @@
     loader.classList.add('k-out');
     setTimeout(function () { loader.hidden = true; }, reduced ? 0 : 950);
     helpBtn.hidden = false;
+    if (window.KhanHUD) window.KhanHUD.show();
   }
 
   var helpBtn = el('button', { 'class': 'k-help', 'aria-label': 'How to play', title: 'How to play', hidden: '' }, '?');

@@ -6,23 +6,24 @@
     <meta name="viewport" id="metaViewport" content="user-scalable=no, initial-scale=1, width=device-width, viewport-fit=cover" data-tdv-general-scale="0.5"/>
     <meta name="apple-mobile-web-app-capable" content="yes"/>
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <script src="lib/tdvplayer.js?v=1646324785832"></script>
-    <link rel="preload" href="locale/en.txt?v=1646324785832" as="fetch" crossorigin="anonymous"/>
-	<link rel="preload" href="script.js?v=1646324785832" as="script"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/r/2/0_0.jpg?v=1646324785832" as="image"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/l/2/0_0.jpg?v=1646324785832" as="image"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/u/2/0_0.jpg?v=1646324785832" as="image"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/d/2/0_0.jpg?v=1646324785832" as="image"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/f/2/0_0.jpg?v=1646324785832" as="image"/>
-	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/b/2/0_0.jpg?v=1646324785832" as="image"/>
+    <script src="lib/tdvplayer.js?v=20261128d"></script>
+    <link rel="preload" href="locale/en.txt?v=20261128d" as="fetch" crossorigin="anonymous"/>
+	<link rel="preload" href="script.js?v=20261128d" as="script"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/r/2/0_0.jpg?v=20261128d" as="image"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/l/2/0_0.jpg?v=20261128d" as="image"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/u/2/0_0.jpg?v=20261128d" as="image"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/d/2/0_0.jpg?v=20261128d" as="image"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/f/2/0_0.jpg?v=20261128d" as="image"/>
+	<link rel="preload" href="media/panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD_0/b/2/0_0.jpg?v=20261128d" as="image"/>
 	<script src="tdvquiz.js" type="text/javascript"></script>
 	<meta name="theme-color" content="#1b110b"/>
-    <link rel="stylesheet" href="khan/intro.css?v=1">
-    <script src="khan/intro.js?v=1" defer></script>
-    <script src="script.js?v=1646324785832"></script>
+    <link rel="stylesheet" href="khan/intro.css?v=2">
+    <script src="khan/intro.js?v=2" defer></script>
+    <script src="khan/hud.js?v=2" defer></script>
+    <script src="script.js?v=20261128d"></script>
     <script type="text/javascript">
         var tour;
-        var devicesUrl = {"mobile":"script_mobile.js?v=1646324785832","general":"script_general.js?v=1646324785832"};
+        var devicesUrl = {"mobile":"script_mobile.js?v=20261128d","general":"script_general.js?v=20261128d"};
 
         (function()
         {
@@ -65,9 +66,9 @@
 
             var settings = new TDV.PlayerSettings();
             settings.set(TDV.PlayerSettings.CONTAINER, document.getElementById('viewer'));
-            settings.set(TDV.PlayerSettings.WEBVR_POLYFILL_URL, 'lib/WebVRPolyfill.js?v=1646324785832');
-            settings.set(TDV.PlayerSettings.HLS_URL, 'lib/Hls.js?v=1646324785832');
-            settings.set(TDV.PlayerSettings.QUERY_STRING_PARAMETERS, 'v=1646324785832');
+            settings.set(TDV.PlayerSettings.WEBVR_POLYFILL_URL, 'lib/WebVRPolyfill.js?v=20261128d');
+            settings.set(TDV.PlayerSettings.HLS_URL, 'lib/Hls.js?v=20261128d');
+            settings.set(TDV.PlayerSettings.QUERY_STRING_PARAMETERS, 'v=20261128d');
 
             tour = new TDV.Tour(settings, devicesUrl);
             tour.bind(TDV.Tour.EVENT_TOUR_INITIALIZED, onVirtualTourInit);
@@ -314,7 +315,7 @@
         #viewer { z-index:1; }
         #preloadContainer { z-index:2; opacity:0; background-color:rgba(0,0,0,1); transition: opacity 0.5s; -webkit-transition: opacity 0.5s; -moz-transition: opacity 0.5s; -o-transition: opacity 0.5s;}
     </style>
-    <link rel="stylesheet" href="fonts.css?v=1646324785832">
+    <link rel="stylesheet" href="fonts.css?v=20261128d">
 
 <meta name="description" content="A 360° treasure hunt in the Alarahan, a Seljuk caravanserai near Antalya: as a digital archaeologist, find the thief who stole part of its inscription.">
 <meta property="og:type" content="website">

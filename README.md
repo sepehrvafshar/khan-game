@@ -14,7 +14,12 @@ Part of the Digital Caravanserai project. Field study supported by the Koç Univ
 ## What is in this repository
 
 - The 3DVista Virtual Tour Pro web export of the game (build of 3 March 2022, the version used in the paper's playtest and analytics).
-- `khan/` – additions made in 2026: a loading screen, a how-to-play guide, a help button, and a warm, rounded theme for the story and quiz cards. The 3DVista tour is paused while the loading screen is up, so the 20-minute clock starts only when the player presses Start.
+- `khan/` – additions made in 2026:
+  - a title screen (a slow 360° pan through the Alarahan's vaulted gallery, the thief and his footprints) that doubles as the loading screen; the tour is paused behind it, so the 20-minute clock starts only on Start;
+  - a how-to-play guide and a help button;
+  - a readable HUD (score, hidden objects, health, time) that reads the quiz engine directly; the original wooden HUD drifted off its plank images on many screens and was missing on phones;
+  - a dark, rounded theme for the story popups, quiz, score and timeout cards;
+  - fixes: the game now ends with the timeout screen when the clock reaches 0:00 (the original export never handled it), and the 3DVista sample menu ("Company name", Location, Floorplan…) no longer opens on phones.
 - `wrangler.jsonc`, `_headers`, `_redirects`, `404.html` – hosting on Cloudflare Workers (static assets).
 
 ## Run locally
@@ -31,6 +36,10 @@ Then open http://localhost:8765.
 CLOUDFLARE_ACCOUNT_ID=<your-account-id> npx wrangler deploy
 ```
 
-## Rights
+## License
 
-© 2021–2022 the authors. All rights reserved. The 360° photographs, illustrations and game content may not be reused without permission. The 3DVista player files (`lib/`, `tdvquiz.js`, `script*.js`) belong to 3DVista.
+Open for everyone to use, with credit:
+
+- **Code** written for this repository (`khan/`, hosting files): [MIT](LICENSE)
+- **Game content** (360° photos, story, quiz cards, illustrations): [CC BY 4.0](LICENSE-CONTENT.md)
+- The 3DVista player runtime (`lib/`, `tdvquiz.js`, `script.js`) belongs to 3DVista and is not covered.
