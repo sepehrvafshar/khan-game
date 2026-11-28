@@ -122,6 +122,34 @@
           return res;
         };
       };
+      // Phone score/timeout card: the stock portrait layout stacks four 150px circles
+      // and runs off the screen. Use one row of small circles instead.
+      try {
+        var data = root.get('data');
+        var circle = { minWidth: 70, height: 70, borderRadius: 35, borderColor: '#f0b35a',
+          title: { fontSize: 10, paddingTop: 0, paddingLeft: 2, paddingRight: 2 },
+          mainValue: { fontSize: 22 }, secondaryValue: { fontSize: 11 }, label: { fontSize: 10 } };
+        data.scorePortraitConfig = { theme: { window: {
+          width: '92%', minWidth: undefined, maxHeight: undefined,
+          paddingLeft: 12, paddingRight: 12, paddingTop: 12, paddingBottom: 12,
+          content: { height: undefined },
+          title: { fontSize: 30, paddingTop: 22, paddingBottom: 6 },
+          description: { paddingLeft: 8, paddingRight: 8 },
+          calification: { fontSize: 18, paddingLeft: 8, paddingRight: 8 },
+          statsContainer: { layout: 'horizontal', horizontalAlign: 'center', verticalAlign: 'middle', gap: 6,
+            paddingLeft: 0, paddingRight: 0, paddingTop: 10, paddingBottom: 6, width: '100%', height: 86, maxHeight: undefined, overflow: 'visible' },
+          stats: circle,
+          timeContainer: { paddingLeft: 8, paddingRight: 8, paddingTop: 6, paddingBottom: 6 },
+          buttonsContainer: { paddingLeft: 8, paddingRight: 8, paddingTop: 14, paddingBottom: 22, gap: 8,
+            button: { paddingLeft: 16, paddingRight: 16, paddingTop: 11, paddingBottom: 11, fontSize: 14 } }
+        } } };
+        data.scoreLandscapeConfig = { theme: { window: {
+          title: { fontSize: 26, paddingTop: 10, paddingBottom: 4 },
+          statsContainer: { gap: 10, paddingTop: 6, paddingBottom: 6 },
+          stats: { minWidth: 84, height: 84, borderRadius: 42, title: { fontSize: 11 }, mainValue: { fontSize: 24 } },
+          buttonsContainer: { paddingTop: 10, paddingBottom: 16 }
+        } } };
+      } catch (e) {}
       wrap('quizShowQuestion', false);
       wrap('quizShowScore', true);
       wrap('quizShowTimeout', true);

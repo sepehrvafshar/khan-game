@@ -91,7 +91,7 @@ quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.elapsedTime = Time
 
 ### Score Name
 score2.label = Health
-score3.label = Hidden Object
+score3.label = Objects
 score1.label = Score
 
 ### Timeout Screen
