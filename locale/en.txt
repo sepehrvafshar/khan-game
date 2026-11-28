@@ -1,0 +1,288 @@
+#: locale=en
+
+## Action
+
+### URL
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182
+
+## E-Learning
+
+### Answer
+questionOption_0327B486_537E_166A_4194_336FBA3A4C42.text = "crying" lion lampholders
+questionOption_183C7C69_537E_16A6_41C9_951F45F83941.text = "crying" tiger lampholders
+questionOption_D718B24D_72BF_4207_41AE_0018D65DB52B.text = 1097
+questionOption_2EE5999E_72BB_CE04_41B1_11C3A16C1A96.text = 1231
+questionOption_D61D6FE0_72BB_423C_41C6_8F5380CFEDDA.text = 1964
+questionOption_D9D87792_55AE_126A_41D1_A2B244D977E2.text = Alara Han
+questionOption_DA1F7B55_55AE_12EE_41D0_B4ED9298674F.text = Altınkapı Ham
+questionOption_004EC39B_5352_119A_41A2_AC3D7891B985.text = Byzantine
+questionOption_CC2945B1_55B2_31A6_41CE_CBDFB6438E87.text = Continue
+questionOption_C4E52210_55B2_3266_41CB_DD8DEE9A20C8.text = Continue
+questionOption_D9E0A54D_55AE_16FE_41D2_D1373EF873F6.text = Evdir Han
+questionOption_1EF49C22_537E_16AA_41C2_995AC6C54976.text = Gas lamps
+questionOption_2ECB9797_72B8_C204_41A3_34396CD3A108.text = He may hide it in this room... 
+questionOption_DBC8E22E_72A7_C204_41CD_9EA4857B3C46.text = I could only try to broke the lock...
+questionOption_2E8BFAFF_72A8_C204_41C0_851118923598.text = I could only try to broke the lock...
+questionOption_DDC10F38_72E7_420C_41A4_C09CBB217866.text = Let me search the room...
+questionOption_18B4FB59_537E_32E6_41B8_F204459F7A58.text = Oil lamps
+questionOption_6C3C34EB_5351_F7BA_41D3_38180F629110.text = Or isn't it safe? 
+questionOption_01A16DB9_5352_11A6_41AB_9E3AAEC27C07.text = Seljuk
+questionOption_6D45F352_5352_32EA_41D3_8286C437808A.text = Should I go in?
+questionOption_C126E60B_55D6_127A_419C_1E7FEB1F7327.text = Start
+
+### Question
+question_C1C2491C_55B1_FE9E_41D2_0FAE5A6CB7CF.title = After last night’s walk to the village to find shelter for a nap, I was more than happy when I encountered a huge renovated caravanserai. However, even there, the trouble found me…  \
+ \
+Someone stole something and running in the dark... \
+But... I heared a sound of breaking... \
+ \
+Oh my god! The thief stoled the upper part of the caravanserai's inscription… \
+ \
+ \
+ \
+ \
+
+question_D404F157_72AB_3E04_41D3_2F91386968A9.title = Ahh.. it is not correct. and I only had one chance to open it...
+question_D49CF601_72A8_C5FC_41D1_38279AAA67D9.title = Ahh.. it is not correct. and I only had one chance to open it...
+question_D8DCE15E_55AF_EE9A_41CE_56915C7A18DD.title = First I should know which caravanserai I am now...
+question_CC9B95EF_55BE_31BA_41C9_FB9437F78030.title = From the very first moment of that journey, I realized that it would not be an ordinary one. I felt the mystery of the adventure in that booomb sound when my car crashed late at night in the middle of nowhere in Antalya near a river… Such a destiny… 
+question_CABC1709_55B2_1266_41D3_01619DE4C2C6.title = No signal and the last surviving percentages of the battery… However, I planned it as a very simple trip to my hometown… \
+I assume my archaeology spirit will never leave me alone… \
+Here I am, staring at a shining light gleaming from far away, a promising chance of survival...  \
+ \
+ \
+
+question_6C7C7ED6_5352_33EA_41C6_929E92FFD5C6.title = Oh my God! The light is on! Is he here? \
+I am scared... 
+question_2E34952C_72BF_4604_41C7_4D6FC2828346.title = Ooops! He locked the door.  \
+What can be the password? \
+ \
+
+question_03F9089C_5372_1F9E_41D3_A37415D96285.title = This .... and a different type of .... are everywhere.... Do they have any meaning?
+question_D4AD2F63_72A9_423C_41C7_6A314A32924D.title = What are these?  \
+They seems to be the broken parts of the inscription... 
+question_025022DF_5352_139A_41B9_9EBDBB9E7435.title = What is this?  \
+There is a book of caravanserai plans... \
+Ah... The first page is torn… \
+What if the thief planned to stole the valuable cultural heritage objects? \
+Ah Evdir Han can be his next destination... \
+It is a .... caravanserai too... \
+
+question_DE08E1AF_72E9_5E04_41D1_2ADB26031815.title = Yess! I guessed the right password... \
+It the was the construction date of the caravanserai that I saw on the inscription... \
+ \
+
+
+### Question Screen
+quizQuestion_D1558C36_DC60_1F1E_41BE_F88470CA2AB8.ok = OK
+
+### Report Screen
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.title = - SCORE -
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.completion = Completed
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.questionsCorrect = Correct
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.downloadCSV = Download .csv
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.questionsIncorrect = Incorrect
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.items = Items Found
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.questions = Questions
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.repeat = Repeat
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.submitToLMS = Submit
+quizScore_D1534C36_DC60_1F1E_41D0_B11D9FF3D3B5.elapsedTime = Time
+
+### Score Name
+score2.label = Health
+score3.label = Hidden Object
+score1.label = Score
+
+### Timeout Screen
+quizTimeout_D1549C36_DC60_1F1E_41D6_875BE9FC3FA9.title = - TIMEOUT -
+quizTimeout_D1549C36_DC60_1F1E_41D6_875BE9FC3FA9.repeat = Repeat
+quizTimeout_D1549C36_DC60_1F1E_41D6_875BE9FC3FA9.score = View Score
+
+## Media
+
+### Audio
+audio_124E21B6_3667_DE04_41C3_F8E421814BED.path = null
+audio_3C3FD50E_2DB1_3267_41BE_3970130F2378.path = null
+AudioResource_4E3C561A_5077_35D2_41CF_1ED2D0C368AB.mp3Url = media/audio_124E21B6_3667_DE04_41C3_F8E421814BED_en.mp3
+AudioResource_4E3C561A_5077_35D2_41CF_1ED2D0C368AB.oggUrl = media/audio_124E21B6_3667_DE04_41C3_F8E421814BED_en.ogg
+AudioResource_4E3C661A_5077_35D2_4173_6625B169BB34.mp3Url = media/audio_3C3FD50E_2DB1_3267_41BE_3970130F2378_en.mp3
+AudioResource_4E3C661A_5077_35D2_4173_6625B169BB34.oggUrl = media/audio_3C3FD50E_2DB1_3267_41BE_3970130F2378_en.ogg
+
+### Floorplan
+map_0DB8111D_52AF_7E04_41D1_9952CC1BD346.path = null
+
+### Image
+imlevel_70E71C47_519F_55B2_41C8_2CC32E6A1AD0.url = media/map_0DB8111D_52AF_7E04_41D1_9952CC1BD346_en_0.jpg
+imlevel_70E7FC47_519F_55B2_41AF_A9A8B24120F8.url = media/map_0DB8111D_52AF_7E04_41D1_9952CC1BD346_en_1.jpg
+imlevel_70E7CC47_519F_55B2_41C4_4513640D5B72.url = media/map_0DB8111D_52AF_7E04_41D1_9952CC1BD346_en_2.jpg
+imlevel_70E7AC47_519F_55B2_41BD_344BB0E8F96D.url = media/map_0DB8111D_52AF_7E04_41D1_9952CC1BD346_en_3.jpg
+imlevel_70E7BC47_519F_55B2_41D3_60CA37F42456.url = media/map_0DB8111D_52AF_7E04_41D1_9952CC1BD346_en_4.jpg
+imlevel_71F895CD_5196_D6B6_41A1_FAA167172F68.url = media/popup_05AC76CB_1ABB_355A_41B9_D24E6C7CB0EB_en_0_0.png
+
+### Popup Image
+popup_05AC76CB_1ABB_355A_41B9_D24E6C7CB0EB.path = null
+
+### Title
+map_0DB8111D_52AF_7E04_41D1_9952CC1BD346.label = Alarahan_Plan
+photo_761953D3_5EA9_C21C_41B3_592F1EF4748D.label = Alarahan_Plan
+panorama_C66E35C3_5552_F1EA_41C2_D4B3481348D9.label = GS__8570
+panorama_F67F54ED_FAF3_C407_41EB_703ACE6468BD.label = GS__8571
+panorama_F178C096_FAF3_5C05_41D9_A429724CFD80.label = GS__8572
+panorama_0FE83A10_52B6_1266_41C9_AA2B35AD7C46.label = GS__8572 copy
+panorama_F1707D6A_FAF3_440D_41EB_89F344B27EDD.label = GS__8573
+panorama_F17018FB_FAF3_4C02_41E4_5C69518F438B.label = GS__8574
+panorama_F173B4C3_FAF3_4402_41E3_E191DD22C5A8.label = GS__8575
+panorama_F1701063_FAF3_3C03_41D4_3262216C6BD0.label = GS__8576
+panorama_F170295C_FAF2_CC06_41E4_D314F1F25245.label = GS__8578
+panorama_F173B4D9_FAF2_C40E_41EA_8B85934F78FB.label = GS__8579
+panorama_F173AB7C_FAF2_CC06_41E9_A6BF6673C6FC.label = GS__8581
+panorama_F1701681_FAF1_44FF_41E7_6B3E8238DBF5.label = GS__8582
+panorama_F1700D63_FAF1_4402_41DF_0CC5A82B2F2B.label = GS__8584
+panorama_F1700533_FAF1_4403_41C6_646C6312F99F.label = GS__8586
+panorama_F1702BC7_FAF1_CC03_41D2_D5BF0DAE400C.label = GS__8588
+panorama_F170327D_FAF1_FC07_41BD_CA736864D0E9.label = GS__8590
+panorama_F170AD85_FAF1_C407_41DC_F7CEF98E3FCB.label = GS__8591
+panorama_F1705127_FAF1_5C02_41C7_8DC63503934F.label = GS__8594
+panorama_F17166B1_FAF6_C41F_41EA_83238C06CEAA.label = GS__8603
+panorama_F17051AD_FAF7_3C06_41E7_977909D4D847.label = GS__8604
+panorama_F170ACFC_FAF7_4405_41D1_BCB6B1A7F194.label = GS__8605
+panorama_F1772C94_FAF7_4406_41EA_699B81F3DB93.label = GS__8609
+panorama_F1774833_FAF7_CC02_41EC_8F5A002A8A51.label = GS__8611
+panorama_F177207E_FAF7_DC05_41E1_499824E4F20D.label = GS__8613
+panorama_F1777BCB_FAF7_CC03_4184_3B8886999B81.label = GS__8614
+panorama_F177DAAC_FAF7_4C06_41A7_7075E0B10839.label = GS__8618
+panorama_F1770686_FAF7_4402_41EC_75398B430484.label = GS__8619
+album_CDA20143_55B6_6EEA_41B8_97750B404253_0.label = HIRSIZ
+album_CF4D7B4E_55D6_12FA_41C4_6111F610BCFD_0.label = HIRSIZ_2
+album_C8A4F017_55F2_6E6A_4197_B1869A6A7FFC_0.label = HIRSIZ_3
+album_CAC56981_55F2_FE66_41D4_D071461CE012_0.label = HIRSIZ_3
+photo_09915911_1A07_6598_41AE_5A67EF497553.label = Inscription
+album_CDA20143_55B6_6EEA_41B8_97750B404253.label = Photo Album HIRSIZ
+album_CF4D7B4E_55D6_12FA_41C4_6111F610BCFD.label = Photo Album HIRSIZ_2
+album_C8A4F017_55F2_6E6A_4197_B1869A6A7FFC.label = Photo Album HIRSIZ_3
+album_CAC56981_55F2_FE66_41D4_D071461CE012.label = Photo Album HIRSIZ_3
+album_189DA50B_5372_167A_41AA_AE6185EEFBCB.label = Photo Album alaralionfacesmall
+album_DE2434F6_5552_17AA_41C3_A242520543FA.label = Photo Album alaralionfacesmall_2
+album_DBB4C53F_55BE_169A_41CE_73F189D380E2.label = Photo Album araba sahnesi
+album_CF781AE8_55D6_13A6_41CC_369C2447CB15.label = Photo Album araba-sahnesi_2
+album_CB375B7D_55F2_329E_41C9_A40F20F87E54.label = Photo Album araba-sahnesi_3
+album_F556E1E2_55B2_71AA_41C9_7881A2666887.label = Photo Album bank sahnesi
+album_F57CE50F_55D7_F67A_41B3_E56CF9BAB04E.label = Photo Album bank-sahnesi_2
+album_C9D89D11_55F2_3666_41D0_DE57919DE4E0.label = Photo Album bank-sahnesi_3
+album_321B8DAA_2EDF_2DAF_41C0_D24EEB5FCE9A.label = Photo Album kilit2
+album_2D19389D_3667_4E04_419B_3D9E8E6202F8.label = Photo Album kilit3
+album_38AA6A34_1A84_DCCE_41BB_6B5B3AB3E603.label = Photo Album pad-lock-isolated
+album_012E45B6_5352_11AA_41D0_A8250E1AEBBA.label = Photo Album top-view-old-book+Plan
+album_D993465A_556E_129A_41C8_A867D7DA42C0.label = Photo Album top-view-old-book_2
+album_189DA50B_5372_167A_41AA_AE6185EEFBCB_0.label = alaralionfacesmall
+album_DE2434F6_5552_17AA_41C3_A242520543FA_0.label = alaralionfacesmall_2
+album_DBB4C53F_55BE_169A_41CE_73F189D380E2_0.label = araba sahnesi
+album_CF781AE8_55D6_13A6_41CC_369C2447CB15_0.label = araba-sahnesi_2
+album_CB375B7D_55F2_329E_41C9_A40F20F87E54_0.label = araba-sahnesi_3
+photo_7ED53E8D_52D2_727E_41B6_A5D8C815A4D6.label = bahaa-remawi-sp-01
+album_F556E1E2_55B2_71AA_41C9_7881A2666887_0.label = bank sahnesi
+album_F57CE50F_55D7_F67A_41B3_E56CF9BAB04E_0.label = bank-sahnesi_2
+album_C9D89D11_55F2_3666_41D0_DE57919DE4E0_0.label = bank-sahnesi_3
+album_321B8DAA_2EDF_2DAF_41C0_D24EEB5FCE9A_0.label = kilit2
+album_2D19389D_3667_4E04_419B_3D9E8E6202F8_0.label = kilit3
+album_38AA6A34_1A84_DCCE_41BB_6B5B3AB3E603_0.label = pad-lock-isolated
+album_012E45B6_5352_11AA_41D0_A8250E1AEBBA_0.label = top-view-old-book+Plan
+album_D993465A_556E_129A_41C8_A867D7DA42C0_0.label = top-view-old-book_2
+
+## Popup
+
+### Body
+htmlText_DFFEF42E_55B6_36BA_41D3_5CA69BE29350.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:justify;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">If you are unsure about a question, you can 'close' it to not lose any score.</SPAN></SPAN></DIV><DIV STYLE="text-align:justify;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Then, you can go after some clues and come back to answer them.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_703BB971_5E59_CE1C_41BE_648C4C73B311.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">A footprint... He may passed from here...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I should have a look to the room...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_69A70C09_5EA9_C60C_41CD_8DB5BA9987A1.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Ah... This is the plan of Alara Han... </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">The security man was right... The caravanserai has a </SPAN><SPAN STYLE="font-family:'Papyrus';"><B>concentric plan</B></SPAN><SPAN STYLE="font-family:'Papyrus';">... It is a very unique one, with plenty of rooms in different rings...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">It means it will be very hard to look for the inscription here...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_D93D5037_55B2_2EAA_41B9_AAA7CBD87ADE.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Ahh... That is right!</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I remembered this caravanserai.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I had read some books about it.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_67B44317_5356_126A_41B6_BB9F9E1AC0C6.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Another oil lamp! </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">So that did not belong to the thief...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">These are the caravanserai's old lamps...<BR/>As I remember, this curved stone is the symbol of a crying lion used as a lamp holder... </SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_75DECB1B_52F2_729A_41CD_E5471D97078A.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Hmmm... These could not be for loading the animal's goods...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">They could be some open rooms for accommodation in the very hot temperature of this location...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_77965ED3_52D2_13EA_41D1_D9625C684636.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">How interesting are the openings on the roofs...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">They are absolutely for lightning…</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';"/></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';"/></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_0586B51D_5356_F69E_41CD_CCDBC6754F03.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I can not waste my time with the inner ring...<BR/>I should fastly go and find him...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_757C7876_5E69_4E04_41C2_6DD3A75B01DD.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I should find the way to the outer ring...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_1CE6C03C_5372_2E9E_41CE_D77AF03DD6D1.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I should look around carefully...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Any clue may be found...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_7944F7E8_52F2_31A6_41D2_7D77DD3B7B4C.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Interesting oil lamp...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Can the thief forget it here?</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_D3D3D1EA_72D9_FE0C_41D4_50C1CEE9FB2B.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">It hurt me... I am injured...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_D33EDC76_72A9_4604_41C5_EB4F43D3BB13.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">It hurt me... I am injured...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_07F8592D_1A8F_3CDE_41B7_D3396FCF0FDD.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">My poor car.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I should repair it after finding the inscription's pieces.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_C4039BAC_55B2_11BE_41B8_04BAD9B0AEBA.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">No, this is not the answer.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">There should be an introductory panel somewhere...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_C7112FAD_55B2_11BE_417B_A2295DD25D5E.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">No, this is not the answer.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">There should be an introductory panel somewhere...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_3526D50F_2ED7_3265_41C3_6D6B5128948D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Oh my God!! It is here...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I find it... </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">So, where is the rest?</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_05912AD6_5351_F3EA_41CA_3E79E9E88323.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">The same footprint... He passed from here...<BR/>I should go to my car and drive to Evdir han...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_16C81D24_5352_16AE_41AF_2391E553D97F.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">The window is open!! He may ran out from here...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">I should be fast!!</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_0339C941_5376_3EE6_4187_381239B3C177.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">There are stairs...<BR/>But the exite is banned...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_765D4B19_52DE_3266_41C5_702628A1B4DC.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">These rooms should have been the accommodation places for the guests...</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_08D2FF88_1A06_DC88_41A6_A52FFE89240E.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">This is the inscription of the han, bearing a date of</SPAN><SPAN STYLE="font-family:'Papyrus';"><B> 1231</B></SPAN><SPAN STYLE="font-family:'Papyrus';">. It makes no reference to the name of the han. It appears that the han takes its name from the Alara river nearby. </SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_6BAEC1B1_537E_11A6_41CD_46364D4F6BA8.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Woow...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Double-headed eagles...</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">So, Alarahan is a Seljuk ceravanserai!</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_8BF99E01_9B0C_7B40_41C3_9E1418CC8D91.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">You are too slow and and losing health by getting tired!</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Continue and try to finish the tour before ranning out of health! </SPAN></SPAN></DIV></div>
+htmlText_8BF81E03_9B0C_7B40_41D4_6EBA3717D3DA.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">You are too slow and and losing health by getting tired!</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Papyrus';">Continue and try to finish the tour before ranning out of health! </SPAN></SPAN></DIV></div>
+
+### Title
+window_8BFBBE01_9B0C_7B40_41C2_DD035F29FC6B.title = ALERT
+window_8BF83E03_9B0C_7B40_41E1_58BE983831E0.title = ALERT
+window_05229FA0_1A85_73C6_419E_405510B4489E.title = Inscription Info
+
+## Skin
+
+### Button
+Button_7DBCA382_7065_343F_41DB_48D975E3D9EC_mobile.label = Contact Information
+Button_7DB37382_7065_343F_41CC_EC41ABCCDE1B_mobile.label = Floorplan
+Button_062AF830_1140_E215_418D_D2FC11B12C47.label = LOREM IPSUM
+Button_062AF830_1140_E215_418D_D2FC11B12C47_mobile.label = LOREM IPSUM
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF_mobile.label = Location
+Button_7DB35382_7065_343F_41C5_CF0EAF3E4CFF_mobile.pressedLabel = Location
+Button_7DB33382_7065_343F_41B1_0B0F019C1828_mobile.label = Panorama List
+Button_7DBC8382_7065_343F_4183_17B44518DB40_mobile.label = Photoalbum
+Button_7DB31382_7065_343F_41D6_641BBE1B2562_mobile.label = Tour Information
+
+### Image
+Image_14435967_36A7_4E04_41C6_985D95DA0B0D.path = null
+Image_3AAAA0D2_5269_3E1C_41D2_C7F8035981C7.path = null
+Image_1B683750_36E8_C21C_41BD_7D21937F5080.path = null
+Image_1A3EF0EA_36AB_5E0C_41C8_A19C65E4EB2F.path = null
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397.path = null
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile.path = null
+Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0.path = null
+Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_mobile.path = null
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A.path = null
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile.path = null
+Image_7DB3C373_7065_34DE_41BA_CF5206137DED_mobile.path = null
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A.url = skin/Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_en.jpg
+Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile.url = skin/Image_062A182F_1140_E20B_41B0_9CB8FFD6AA5A_mobile_en.jpg
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397.url = skin/Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_en.jpg
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile.url = skin/Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile_en.jpg
+Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0.url = skin/Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_en.jpg
+Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_mobile.url = skin/Image_0B48D65D_11C0_6E0F_41A2_4D6F373BABA0_mobile_en.jpg
+Image_14435967_36A7_4E04_41C6_985D95DA0B0D.url = skin/Image_14435967_36A7_4E04_41C6_985D95DA0B0D_en.png
+Image_1A3EF0EA_36AB_5E0C_41C8_A19C65E4EB2F.url = skin/Image_1A3EF0EA_36AB_5E0C_41C8_A19C65E4EB2F_en.png
+Image_1B683750_36E8_C21C_41BD_7D21937F5080.url = skin/Image_1B683750_36E8_C21C_41BD_7D21937F5080_en.png
+Image_3AAAA0D2_5269_3E1C_41D2_C7F8035981C7.url = skin/Image_3AAAA0D2_5269_3E1C_41D2_C7F8035981C7_en.png
+Image_7DB3C373_7065_34DE_41BA_CF5206137DED_mobile.url = skin/Image_7DB3C373_7065_34DE_41BA_CF5206137DED_mobile_en.jpg
+
+### Label
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8_mobile.text = DOLOR SIT AMET, CONSECTETUR
+Label_22BB32F4_3075_D173_4191_C8B45B85DEB8.text = DOLOR SIT AMET, CONSECTETUR
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83.text = LOREM IPSUM
+Label_22BB22F4_3075_D173_41BB_3ACDC6CCCC83_mobile.text = LOREM IPSUM
+
+### Multiline Text
+HTMLText_1F95DE40_022E_7BF1_4170_16BB769D1510.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.31vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.31vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.5200000000000005vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:4.52vw;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.4500000000000006vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.45vw;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.4500000000000006vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.45vw;font-family:'Oswald';"><B><I>DOLOR SIT AME</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.3299999999999996vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:1.33vw;font-family:'Oswald';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.28vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:0.54vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.72vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.2099999999999995vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.21vw;font-family:'Oswald';"><B><I>DONEC FEUGIAT:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;"> • Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.2099999999999995vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.21vw;font-family:'Oswald';"><B><I>LOREM IPSUM:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.2099999999999995vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:1.21vw;font-family:'Oswald';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_0B4B0DC1_11C0_6277_41A4_201A5BB3F7AE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:1.3799999999999997vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:1.38vw;font-family:'Oswald';"><B><I>JOHN DOE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.0699999999999996vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.07vw;font-family:'Oswald';"><I>Licensed Real Estate Salesperson</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.28vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.0699999999999996vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:1.07vw;font-family:'Oswald';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.0699999999999996vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:1.07vw;font-family:'Oswald';"><I>jhondoe@realestate.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.0699999999999996vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:1.07vw;font-family:'Oswald';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.54vw;"><BR STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-size:0.28vw;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:0.72vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:0.72vw;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_0B42C466_11C0_623D_4193_9FAB57A5AC33.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.199999999999996vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:8.2vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.6899999999999995vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.69vh;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.6899999999999995vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.69vh;font-family:'Oswald';"><B><I>DOLOR SIT AMET</I></B></SPAN></SPAN></DIV></div>
+HTMLText_062AD830_1140_E215_41B0_321699661E7F_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.279999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.28vmin;font-family:'Oswald';"><B><I>LOREM IPSUM</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.279999999999994vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.28vmin;font-family:'Oswald';"><B><I>DOLOR SIT AME</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.69vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.69vmin;font-family:'Oswald';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.06vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.56vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.06vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.56vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.06vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.56vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:5.69vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.69vmin;font-family:'Oswald';"><B><I>DONEC FEUGIAT:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.31vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.31vmin;"> </SPAN><SPAN STYLE="font-size:3.06vmin;">• Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.0599999999999987vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.06vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.06vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.56vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:5.69vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.69vmin;font-family:'Oswald';"><B><I>LOREM IPSUM:</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.69vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.69vmin;font-family:'Oswald';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_0B4B0DC1_11C0_6277_41A4_201A5BB3F7AE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:9.720000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:9.72vmin;font-family:'Oswald';"><B><I>JOHN DOE</I></B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.420000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.42vmin;font-family:'Oswald';"><I>Licensed Real Estate Salesperson</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.17vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.97vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:4.169999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.17vmin;font-family:'Oswald';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.169999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.17vmin;font-family:'Oswald';"><I>jhondoe@realestate.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.169999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:4.17vmin;font-family:'Oswald';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:0.97vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.97vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:0.97vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.97vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_1060D08E_36A8_DE04_419F_34263F52C255.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Papyrus';"><B>Time: {{quiz.time.remaining}} / {{quiz.time.limit}}</B></SPAN></SPAN></DIV></div>
+HTMLText_1A133B0E_36E8_C204_41C1_FD7AD5F5069E.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Papyrus';">Health: {{quiz.score2.score}} / 100</SPAN></SPAN></DIV></div>
+HTMLText_1018C470_36A8_C61C_41B4_4ED3F9F445A0.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Papyrus';">Hidden Objects: {{quiz.score3.score}} / {{quiz.score3.item.count}}</SPAN></SPAN></DIV></div>
+HTMLText_0DDF3B2F_1DAD_1258_41B1_FC1A0CBF9EF1.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Papyrus';">Score: {{quiz.score1.score}}</SPAN></SPAN></DIV></div>
+HTMLText_7DB2E382_7065_343F_41C2_951F708170F1_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:10.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:10.5px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Khan Game · Alarahan

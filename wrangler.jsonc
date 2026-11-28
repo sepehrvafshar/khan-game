@@ -1,0 +1,15 @@
+{
+  // Static-assets-only Worker (no server code). Deploy: CLOUDFLARE_ACCOUNT_ID=... npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "khan-game",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "khangame.sepafshar.com", "custom_domain": true }
+  ]
+}
