@@ -5,6 +5,11 @@
 (function () {
   'use strict';
 
+  // Key moments for the anonymous counter on sepafshar.com: each at most once per visit, nothing if it did not load.
+  var marked = {};
+  function mark(name) { if (marked[name]) return; marked[name] = 1; try { if (window.SVA_APP) window.SVA_APP.event(name); } catch (e) {} }
+  window.KHAN_MARK = mark;
+
   var ICON = {
     star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.5 6 .7-4.4 4.1 1.2 5.9L12 16.5 6.6 19.4l1.2-5.9L3.4 9.4l6-.7z"/></svg>',
     eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
@@ -77,6 +82,9 @@
       el.objV.textContent = found + '/' + total;
       if (last.found !== undefined && found > last.found) { bump(el.objPill, 'k-pop'); floatText(el.objPill, 'Found!'); }
       last.found = found; last.total = total;
+      if (found >= 1) mark('first find');
+      if (found >= Math.ceil(total / 2)) mark('halfway');
+      if (found >= total) mark('all found');
     }
 
     var hp = Math.max(0, s2.score == null ? 100 : s2.score), hpMax = s2.totalScore || 100;
@@ -114,6 +122,7 @@
       var wrap = function (name, ends) {
         var orig = root[name]; if (typeof orig !== 'function') return;
         root[name] = function () {
+          if (name === 'quizShowScore') mark('finished'); else if (name === 'quizShowTimeout') mark('timeout');
           var res = orig.apply(this, arguments);
           if (narrow()) {
             hud.classList.add('k-aside');

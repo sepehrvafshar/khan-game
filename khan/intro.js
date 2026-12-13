@@ -218,6 +218,7 @@
 
   function finishBegin() {
     started = true;
+    try { window.KHAN_MARK && window.KHAN_MARK('started'); } catch (e) {}
     resume();
     loader.style.pointerEvents = 'none'; // let clicks reach the tour while it fades
     loader.classList.add('k-out');
